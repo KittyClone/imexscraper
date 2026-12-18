@@ -1,6 +1,6 @@
 Metadata-Version: 2.4
-Name: imexscraper
-Version: 0.1.1
+Name: imsexscraper
+Version: 0.1.2
 Summary: Download images from imx.to galleries and save them as a zip archive.
 Author: helloitty24-design
 License: GPL-3.0-or-later
@@ -17,20 +17,21 @@ Requires-Dist: requests>=2.0
 Requires-Dist: beautifulsoup4>=4.0
 Dynamic: license-file
 
-# imexscraper
+# imsexscraper
 
-A simple Python package for downloading images from `imx.to` galleries and packaging them into a ZIP file.
+A simple package for downloading images from `imx.to` galleries and packaging them into a ZIP file.
+It automatically submits IMX's "Continue to your image" page before downloading each image.
 
 ## Installation
 
 ```bash
-pip install .
+pip install imsexscraper
 ```
 
 ## Usage
 
 ```bash
-imexscraper https://imx.to/g/1ktrx
+imsexscraper https://imx.to/g/1ktrx
 ```
 
 or with Python module mode:
@@ -42,10 +43,12 @@ python -m imexscraper https://imx.to/g/1ktrx
 To specify an output folder:
 
 ```bash
-imexscraper https://imx.to/g/1ktrx -o my_gallery
+imsexscraper https://imx.to/g/1ktrx -o my_gallery
 ```
 
 ## Python API
+
+The installed distribution is named `imsexscraper`; the Python import package remains `imexscraper`.
 
 ```python
 from imexscraper import download_gallery_to_zip

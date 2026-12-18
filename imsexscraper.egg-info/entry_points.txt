@@ -1,2 +1,3 @@
 [console_scripts]
 imexscraper = imexscraper.cli:main
+imsexscraper = imexscraper.cli:main

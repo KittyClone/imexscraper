@@ -1,0 +1,14 @@
+LICENSE
+README.md
+pyproject.toml
+imexscraper/__init__.py
+imexscraper/__main__.py
+imexscraper/cli.py
+imexscraper/scraper.py
+imsexscraper.egg-info/PKG-INFO
+imsexscraper.egg-info/SOURCES.txt
+imsexscraper.egg-info/dependency_links.txt
+imsexscraper.egg-info/entry_points.txt
+imsexscraper.egg-info/requires.txt
+imsexscraper.egg-info/top_level.txt
+tests/test_scraper.py

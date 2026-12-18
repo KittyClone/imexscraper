@@ -3,8 +3,8 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "imexscraper"
-version = "0.1.1"
+name = "imsexscraper"
+version = "0.1.2"
 description = "Download images from imx.to galleries and save them as a zip archive."
 readme = "README.md"
 requires-python = ">=3.8"
@@ -29,6 +29,7 @@ classifiers = [
 
 [project.scripts]
 imexscraper = "imexscraper.cli:main"
+imsexscraper = "imexscraper.cli:main"
 
 [tool.setuptools]
 packages = ["imexscraper"]

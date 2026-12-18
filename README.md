@@ -1,17 +1,18 @@
-# imexscraper
+# imsexscraper
 
-A simple Python package for downloading images from `imx.to` galleries and packaging them into a ZIP file.
+A simple package for downloading images from `imx.to` galleries and packaging them into a ZIP file.
+It automatically submits IMX's "Continue to your image" page before downloading each image.
 
 ## Installation
 
 ```bash
-pip install .
+pip install imsexscraper
 ```
 
 ## Usage
 
 ```bash
-imexscraper https://imx.to/g/1ktrx
+imsexscraper https://imx.to/g/1ktrx
 ```
 
 or with Python module mode:
@@ -23,10 +24,12 @@ python -m imexscraper https://imx.to/g/1ktrx
 To specify an output folder:
 
 ```bash
-imexscraper https://imx.to/g/1ktrx -o my_gallery
+imsexscraper https://imx.to/g/1ktrx -o my_gallery
 ```
 
 ## Python API
+
+The installed distribution is named `imsexscraper`; the Python import package remains `imexscraper`.
 
 ```python
 from imexscraper import download_gallery_to_zip

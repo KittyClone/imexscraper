@@ -67,7 +67,21 @@ def get_direct_image_url(viewer_url, session, verbose=True):
             for inp in form.find_all('input')
             if inp.get('name')
         }
-        res = session.post(post_url, data=form_data)
+        submit_control = form.find(
+            lambda tag: (
+                tag.name == 'button'
+                and tag.get('name')
+                and tag.get('type', 'submit').lower() == 'submit'
+            ) or (
+                tag.name == 'input'
+                and tag.get('name')
+                and tag.get('type', '').lower() == 'submit'
+            )
+        )
+        if submit_control:
+            form_data[submit_control['name']] = submit_control.get('value', '')
+
+        res = session.post(post_url, data=form_data, headers={'Referer': viewer_url})
         res.raise_for_status()
         soup = BeautifulSoup(res.text, 'html.parser')
 
